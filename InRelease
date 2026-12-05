@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Date: Sat, 05 Dec 2026 05:01:31 +0000
+Label: unstable
+Origin: ctu-mrs
+MD5Sum:
+ 93f681d7ead49dfa261a5af66cb628a5           254187 Packages
+ 46fc26ea7520f972cd329453e5bb75fe            46457 Packages.gz
+ 1797fa67b7a6afd969da97bdcd444f8d               70 Release
+SHA1:
+ 2b358ae9cf141a0b4a5d620db7f50ad4aa47acad           254187 Packages
+ 113a4d198c8fd8e71352a33eaac9002596a6b7d0            46457 Packages.gz
+ 0caacc5b459aaf56d831b2d88c03de5e5235494a               70 Release
+SHA256:
+ 564b15039c3d801c2d9fef41163c09677866028e61d08a085c350aef1aae12fe           254187 Packages
+ c692f5ae3fbe9c634b5f4155675a2773a12ccec0ea0fb916e3b5e1db820c5191            46457 Packages.gz
+ c0aa7c1437342b3bb7362308496048f9935db2f66ad0f491fcbd5a80ad1af970               70 Release
+SHA512:
+ cdbffa6414deb0d0f240a5206cae43c9497812ed89cf0b3c9a3aa1315ca800a702431ac7e3d0efc64904bafb78f350a83ffdd4b097e9718a937af167a93c71bf           254187 Packages
+ 1721537c251632f96946a6bc98f4b8ee332a00d22ed4ced53b3af9c0986769aaad9560e8a662c473b1c97d1829ec5ddda0d16fafc8f80f334f9fd4df4f0073a2            46457 Packages.gz
+ b196e700c22b44a4ec5dcca5b0a007cdc960607efa22de2635213a55dbf5928540f74e4063eb16885cad7f03bce59e2832f69bf352986fc78201b238656d3f77               70 Release
+-----BEGIN PGP SIGNATURE-----
+
+iQJLBAEBCgA1FiEEb03deYxGy/GR9vy/sp02ABwZjREFAmsTmqsXHHRvbWFzLmJh
+Y2FAZmVsLmN2dXQuY3oACgkQsp02ABwZjRFZ8A/6AuMZfN8ZJEzdK+deFe5mhOHM
+1QqJgDESirBh4oMfkBQwmCACx5pLh4gn7HO0H5dUkU9FBnso9Xu1PBh2sEhPaykz
+RHlgs+SrqbTgEa3AReWQ6FRm2LYC7zfOB9RB9IBFNjOSS5V9ceWAU9uwT4Gl1Veq
+fcbwLEmcHwHJBwQtrr0kdEzr8lh2DaDKCsM45DDfyzsYtdNiwyolOM7Sum97sd4H
+Ph7w+p5WtdXwzSeGhfeAO0Z+X59SiZHYFyCR5Aqdeqn2CEOOijl/6vQG5UeQSiQs
+6if1XyqeD5U3kpkBtliJdHL//uvIi7R844uUeQQrVN5U7UnQUnlvpzLj3Il6Ttsz
++xCCl5zpP5y7vdFM4wHioqrRLPseNpjAd4zYqfWmkzx6+oc8D79IONd6DpWi4PHR
+L4S3nP4+eIpp7BBjzuYmwiMiRYr8XadoOZFxOo5t+AsRJ3FbbmC6KElFfxl2C3uD
++GxRPuhHRJIyaBwEPRcEKeUc6fP/YhLcFZrpaNx9rdB/rz1eCmf0zRKZS0+4I1HS
+4iXEDh3JtDqElmcMrJIIhypoScrO6MLg3q4+FDLQcx9UI/GXlilWxnTOesMaaAJe
+VfZ+pnZnz73nc9fq0UMxxX68D/bRz7VqUWs74FRyDiIA5GFfVghooOEseThj3LQ4
+eBhknpWfBBxXVQCLxt4=
+=NscJ
+-----END PGP SIGNATURE-----
