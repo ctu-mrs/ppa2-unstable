@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Date: Sat, 12 Dec 2026 08:49:42 +0000
+Label: unstable
+Origin: ctu-mrs
+MD5Sum:
+ 37d64aa1de9674b660ca8abcef484fa2           257857 Packages
+ e8c7eb16cb4ba8d80280139a63afd8df            46476 Packages.gz
+ 5a2baa8f50f6d59afffb13f9453f3985               70 Release
+SHA1:
+ 2effefbeb01ca4d24bc3b4aa55c67a26265bce37           257857 Packages
+ f85355db2d3de74ee3e6a2c44cfea4a9b834e391            46476 Packages.gz
+ 65252f7c22b7d7ccb9fa008c404a0c60a74e166a               70 Release
+SHA256:
+ c79bca35fab5138f6307d1c088bd596e24f552e0a144b549c9a9f4fb174ededd           257857 Packages
+ 45c3ff1fdb93d003b8a4f1a4bd7566ee6841303200b805e27a45a2e6e29d0b39            46476 Packages.gz
+ 811596080f492cb6a87ccdb09d07292c0aa6019103d01a9d82c1021d1334bc6b               70 Release
+SHA512:
+ 928911eecf9d57a2dd10a89cdbff6bc345d87aa50c80d57b294821b84dbe1e498f61a39957388290569ee67b26ad9b8591e678c9af0f6ded4ae112e7b36e4fed           257857 Packages
+ 59864ca35b9dee54f00bee6614ee56484eb4ff836e0cbdbe2ab0a6cd94f149bd67bfa03f5e9ed69b394acd91f402e014c886369c36a2c9b894179e4f68a0edbe            46476 Packages.gz
+ 1b1cab00d57d01693a8bf88dc1c236fd491afe85a80a20cf639ae843373cf4c2837e04f5cfce59783990cb0732c48810bb41eb9df8e804e84d014d1ce1e9c51b               70 Release
+-----BEGIN PGP SIGNATURE-----
+
+iQJLBAEBCgA1FiEEb03deYxGy/GR9vy/sp02ABwZjREFAmsdCqYXHHRvbWFzLmJh
+Y2FAZmVsLmN2dXQuY3oACgkQsp02ABwZjRGQ8g/+Nub/sHedKsKPiBWl0Y2YCGML
+fvPHC6Z1v0UZ59K79Y1i2iHvu19BDyCMJESDaPYVRrCZPdT7X9Q1u5eapSnvYjEK
+x+Y4yfowB/tmXG0d0kSCHIWzRk1MmYQlfucHP64gEl6l0HwGrs38IFz/Gzpg3oHQ
+dedMyRoIoxogdLhvcZjIm/p/3Pjr1ogoH/OZmkBl9LIuwAGOImpThyaI9LMAeYfd
+n8+vAvhuJE6xKmTRr9sJN5zaOgtW13zz+wZIwRXIdlmlEjSPAe4NhEa/ENjh5y32
+j1/7wzVaVAg9U/KnzqYXrIPGNBbzvWBqv5X3EEIioFgvsh3F1cp+JVabOrli0HaN
+oH7zyiisq4LDlHNNk08Q3EbTORNiAXm9M9GvZDGpSAQ5t8T6yorCEmtudUWfFcF2
+Fufo7idNyZaRk27dDPI8ufugfaBPFxJVpYnnsQyeeMPuC3QrlXceQgeoyBozPpIw
+ILFX2jlqJJ5apK2/pogymnREeiDEjsfOWNXtB1lf6wN7ond5CeiBWqEHxAdN8+jb
+W3liptBEAfUjJrhe8UCcYEUwelNsFMlyifqox7YweuuTeTaQWns6Nmwv+S9B+Jlb
+abpJyzoFDB7GjGyZOzaj5pR4rMaQLJbuuwWIrsoY0nWfBC7qSOiMtDfRi34M7IMO
+nJJteEw1TQf26y7OnWQ=
+=WjTG
+-----END PGP SIGNATURE-----
